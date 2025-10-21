@@ -1,0 +1,38 @@
+[
+  {
+    "número": 1,
+    "cedula": "12345",
+    "servicio": "Ginecologia",
+    "estado": "Cirugia suspendida"
+  },
+  {
+    "número": 2,
+    "cedula": "6789",
+    "servicio": "Oncologia",
+    "estado": "Oncologia"
+  },
+  {
+    "número": 3,
+    "cedula": "901238",
+    "servicio": "Oftalmologia",
+    "estado": "Oftalmologia"
+  },
+  {
+    "número": 4,
+    "cedula": "89012",
+    "servicio": "Urologia",
+    "estado": "Urologia"
+  },
+  {
+    "número": 5,
+    "cedula": "msa231234",
+    "servicio": "Traumatologia",
+    "estado": "Traumatologia"
+  },
+  {
+    "número": 6,
+    "cedula": "7365273498",
+    "servicio": "Ginecologia",
+    "estado": "Ginecologia"
+  }
+]

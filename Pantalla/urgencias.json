@@ -1,0 +1,194 @@
+[
+    {
+        "unidad": "Consultorio 1",
+        "medico": "Dr. Sánchez",
+        "cedula": "nxcbxcv",
+        "estado": "En consulta"
+    },
+    {
+        "unidad": "Consultorio 2",
+        "medico": "",
+        "cedula": "",
+        "estado": "En cirugia"
+    },
+    {
+        "unidad": "Consultorio 3",
+        "medico": "",
+        "cedula": "",
+        "estado": "Alta"
+    },
+    {
+        "unidad": "Consultorio 4",
+        "medico": "",
+        "cedula": "",
+        "estado": "Estancia Corta"
+    },
+    {
+        "unidad": "Consultorio 5",
+        "medico": "",
+        "cedula": "",
+        "estado": "En Observacion"
+    },
+    {
+        "unidad": "Consultorio 6",
+        "medico": "",
+        "cedula": "",
+        "estado": "En consulta"
+    },
+    {
+        "unidad": "Cama 1",
+        "medico": "",
+        "cedula": "",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "unidad": "Cama 2",
+        "medico": "",
+        "cedula": "",
+        "estado": "En consulta"
+    },
+    {
+        "unidad": "Cama 3",
+        "medico": "DRA. IVONNE GONZALEZ ESPINOZA",
+        "cedula": "awdoiajwdoijqow",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "unidad": "Cama 4",
+        "medico": "Dr. Luis Fernández",
+        "cedula": "kmfk15",
+        "estado": "En Observacion"
+    },
+    {
+        "unidad": "Cama 5",
+        "medico": "Dra. Ana López",
+        "cedula": "dnfj554",
+        "estado": "Ocupado"
+    },
+    {
+        "unidad": "Cama 6",
+        "medico": "",
+        "cedula": "",
+        "estado": "Estancia Corta"
+    },
+    {
+        "unidad": "Cama 7",
+        "medico": "",
+        "cedula": "",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "unidad": "Cama 8",
+        "medico": "",
+        "cedula": "",
+        "estado": "Alta"
+    },
+    {
+        "unidad": "Cama 9",
+        "medico": "",
+        "cedula": "",
+        "estado": "Pase a piso"
+    },
+    {
+        "unidad": "Cama 10",
+        "medico": "DR. FLAVIO ALFREDO ASUNCION REYES LOPEZ",
+        "cedula": "swdasd",
+        "estado": "En cirugia"
+    },
+    {
+        "unidad": "Cama 11",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 12",
+        "medico": "",
+        "cedula": "",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "unidad": "Cama 13",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 14",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 15",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 16",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 17",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 18",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 19",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 20",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 21",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 22",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 23",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 24",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 25",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 26",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    }
+]

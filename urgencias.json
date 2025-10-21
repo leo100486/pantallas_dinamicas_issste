@@ -1,0 +1,194 @@
+[
+    {
+        "unidad": "Consultorio 1",
+        "medico": "",
+        "cedula": "",
+        "estado": "En consulta"
+    },
+    {
+        "unidad": "Consultorio 2",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Consultorio 3",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Consultorio 4",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Consultorio 5",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Consultorio 6",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 1",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 2",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 3",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 4",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 5",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 6",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 7",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 8",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 9",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 10",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 11",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 12",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 13",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 14",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 15",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 16",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 17",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 18",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 19",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 20",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 21",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 22",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 23",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 24",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 25",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    },
+    {
+        "unidad": "Cama 26",
+        "medico": "",
+        "cedula": "",
+        "estado": "Disponible"
+    }
+]

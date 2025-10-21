@@ -1,0 +1,38 @@
+[
+    {
+        "número": 1,
+        "médico": "DRA. QUETZALI DUARTE NAJERA",
+        "especialidad": "Traumatología",
+        "estado": "Cirugía Suspendida"
+    },
+    {
+        "número": 2,
+        "médico": "DR. FLAVIO ALFREDO ASUNCION REYES LOPEZ",
+        "especialidad": "Traumatología",
+        "estado": "En Cirugía"
+    },
+    {
+        "número": 3,
+        "médico": "Dra. Torres",
+        "especialidad": "Cirugía General",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 4,
+        "médico": "Dr. Castillo",
+        "especialidad": "Traumatología",
+        "estado": "En Cirugía"
+    },
+    {
+        "número": 5,
+        "médico": "Dra. Ramírez",
+        "especialidad": "Ginecología",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 6,
+        "médico": "Dr. Pérez",
+        "especialidad": "Cirugía General",
+        "estado": "Cirugia Suspendida"
+    }
+]

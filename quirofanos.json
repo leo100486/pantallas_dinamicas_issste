@@ -1,0 +1,38 @@
+[
+    {
+        "número": 1,
+        "médico": "Dra. Laura Martínez",
+        "especialidad": "Traumatología",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 2,
+        "médico": "Dr. Javier Rodríguez",
+        "especialidad": "Traumatología",
+        "estado": "En Cirugía"
+    },
+    {
+        "número": 3,
+        "médico": "Dra. Ana López",
+        "especialidad": "Cirugía General",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 4,
+        "médico": "Dr. Carlos Sánchez",
+        "especialidad": "Ginecología",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 5,
+        "médico": "Dra. Sofía Pérez",
+        "especialidad": "Ginecología",
+        "estado": "Cirugia Suspendida"
+    },
+    {
+        "número": 6,
+        "médico": "Dr. Luis Fernández",
+        "especialidad": "Cirugía General",
+        "estado": "En Cirugía"
+    }
+]
